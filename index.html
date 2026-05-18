@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="FR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apprendre HTML</title>
+</head>
+
+<body>
+
+    <!--titre principal-->
+    <h1>Apprendre HTML</h1>
+    <h2>Apprendre HTM</h2>
+    <h3>Apprendre HTM</h3>
+    <h4>Apprendre HTM</h4>
+    <h5>Apprendre HTM</h5>
+    <h6>Apprendre HTM</h6>
+    <hr>
+
+    <!--pragraphe-->
+
+    <p>Je suis futur developpeur</p>
+    <hr>
+
+    <!--image-->
+
+    <img src="image/image.jpg" alt="photo">
+    <hr>
+    <!--lien-->
+    <a href="test.html">test</a>
+
+    <!-- les balises mise en form -->
+    <b>gras</b>
+    <hr>
+    <i>En mode Italic</i>
+    <hr>
+    <u>souligne</u>
+    <hr>
+    <strong>Important</strong>
+    <hr>
+    <p>je suis etudiant en informatique de gestion <strong>passione par le devolopment web
+
+        </strong></p>
+    <hr>
+    <em>Accentue</em>
+    <hr>
+
+    <!-- Balise pre -->
+    <h1>balise pre</h1>
+    <pre>
+        Ataya 1
+        cafe 2
+        pomme 3
+     </pre>
+    <hr>
+    <!-- 
+             les liste
+             => unordred list(liste nom ordonnee)=> <ul>
+             => ordred liste (liste ordonnee=) => <ol>  
+             => description list (liste de description)             
+      -->
+    <!--liste nom ordonnee -->
+    <h1>liste nom ordonnee</h1>
+    <ul><br>
+        <li type="circle"> Ataya Matin</li>
+        <li type="square"> Ataya Midi</li>
+        <li type="none"> Ataya Soir</li>
+        <li> Ataya Nuit</li>
+    </ul> <br>
+    <!--liste ordonnee -->
+    <h1>liste ordonnee</h1>
+    <ol type="A">
+        <li>HTML</li>
+        <li>Css</li>
+        <li>Javascript</li>
+        <li>PHP</li>
+    </ol><br>
+    <!-- imbrication de ul + ol-->
+    <ul>
+        <li> Language
+            <ol>
+                <li>HTML</li>
+                <li>Css</li>
+                <li>Javascript</li>
+                <li>PHP</li>
+            </ol>
+        </li>
+        <li>Code</li>
+        <li> projet</li>
+    </ul><br>
+    <!--liste de description -->
+    <h1>liste de description</h1>
+    <dl>
+        <dt>HTMT</dt>
+        <dd>HTML: est un language de Balisage qui permet de structuree une page web</dd>
+        <dt> CSS</dt>
+        <dd>
+            est un language pour styliser
+        </dd>
+        <dt>Javascript </dt>
+        <dd>est un language de programtion oriente objet. </dd>
+    </dl>
+    <!-- Balisse table-->
+    <h3> table Simple</h3>
+    <table border="1">
+        <tr>
+            <th> Nom</th>
+            <th>Prenom</th>
+            <th>Age</th>
+            <th>Vile</th>
+            <th>Profil</th>
+        </tr>
+
+        <tr>
+            <td> ndeye seynabou</td>
+            <td> Sarr</td>
+            <td>10</td>
+            <td>Dakar</td>
+            <td> Etudiant</td>
+        </tr>
+
+        <tr>
+            <td> ndeye Awa</td>
+            <td> Diop</td>
+            <td>15</td>
+            <td>Pikine</td>
+            <td> Etudiant</td>
+        </tr>
+
+        <tr>
+            <td> Amy</td>
+            <td> Ndiaye</td>
+            <td>17</td>
+            <td>kaffrine</td>
+            <td> Etudiant</td>
+        </tr>
+    </table>
+
+    <!-- la balise table-->
+    <h3> tableau avec thead et thbody</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th> Nom</th>
+                <th>Prenom</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+
+        <thbody>
+            <tr>
+                <td> Amy</td>
+                <td> Ndiaye</td>
+                <td>17</td>
+            </tr>
+        </thbody>
+        <tfoot>
+            <tr>
+                <td>Liste des participants</td>
+            </tr>
+        </tfoot>
+    </table>
+    <hr>
+
+    <header></header>
+    <Main></Main>
+    <footer> </footer>
+    <!-- colsapn-->
+    <h3> colspan & rowspan</h3>
+    <table border="3">
+        <tr>
+            <th> Nom comple</th>
+            <th> Ville</th>
+            <th> Adresse</th>
+        </tr>
+        <tr>
+            <td rowspan="2"> ndeye seynabou sarr</td>
+            <td> kaffrine</td>
+            <td>medina</td>
+        </tr>
+        <tr>
+            <td> nabou sall</td>
+            <td> kolda</td>
+            <td>medina</td>
+        </tr>
+        <tr>
+            <td colspan="3"> fin du tableau</td>
+        </tr>
+    </table>
+    <hr>
+
+
+    <!-- exercice 1-->
+    <!-- table=> pour cree un tableau
+            thead=> table head( l`entete du tableau)
+            tbody=> table body ( le cops du tableau)
+            tfoot=> table footer( le pied du tableau)
+            tr   => table real( une ligne das un tableau)
+            th   => table header( une celulle d entete)
+            td   => table data ( une celulle de corps)
+       -->
+    <h1> tableau des notes detudiants d`une classe</h1>
+    <!-- 3 maniersde stylisation-->
+    Css externe
+    Css interne
+    Css inline
+    <!-- stylisation avec css interne-->
+    <style>
+        table {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 20px;
+        }
+
+        thead {
+            background-color: rgb(67, 67, 233);
+            color: white;
+        }
+    </style>
+    <table class="table" border="1">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nom</th>
+                <th>Prenom</th>
+                <th>Telephone</th>
+                <th> Email</th>
+                <th>Ville</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>0</td>
+                <td>diope</td>
+                <td> fatou</td>
+                <td> 786548809</td>
+                <td>diopfatou@gmail.com</td>
+                <td>Tamba</td>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>diope</td>
+                <td> Awa</td>
+                <td> 764578909</td>
+                <td>awadi@gmail.com</td>
+                <td>Dakra</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>tall</td>
+                <td> fatou</td>
+                <td> 782368809</td>
+                <td>tallfatou@gmail.com</td>
+                <td>Tamba</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Faye</td>
+                <td> Coumba</td>
+                <td> 786548123</td>
+                <td>coumba faye@gmail.com</td>
+                <td>Medina</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Camara</td>
+                <td> Abdou</td>
+                <td> 703214880</td>
+                <td>abdoucamara@gmail.com</td>
+                <td>Mboure</td>
+            </tr>
+        </tbody>
+    </table><br>
+    <hr>
+   
+
+</body>
+
+</html>

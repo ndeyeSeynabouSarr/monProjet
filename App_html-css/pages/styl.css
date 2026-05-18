@@ -1,0 +1,253 @@
+/* selectionnee tout les balisse*/
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-decoration: none;
+
+}
+
+
+header {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    height: 40px;
+    width: 100%;
+
+}
+img{
+    width: 70px;
+    height: 30px;
+    float: left;
+    margin-bottom: -50px;
+}
+
+
+.active {
+    color: red !important;
+}
+
+    
+
+
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+    padding: 20px;
+    
+}  
+   
+
+.navbar ul {
+    display: flex;
+    justify-content:center;
+    /* margin-top: 7px; */
+    
+    
+    
+
+
+
+}
+
+.navbar ul a {
+    padding: 20px;
+    font-size: 17px;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+
+.navbar ul a:hover {
+    color: red;
+}
+
+/* baniere*/
+.banner {
+    background-color: rgb(24, 116, 108);
+    width: 100%;
+    height: 200px;
+}
+
+.banner h1,
+p {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 70px;
+    padding-top: 10vh;
+    color: whitesmoke;
+}
+
+.banner p {
+    padding-top: 10px;
+    font-size: 30px;
+}
+
+/* about */
+.About {
+    padding: 40px;
+    text-align: center;
+}
+
+.About-container {
+    display: flex;
+    justify-content: center;
+    gap: 20Px;
+}
+
+.About .title h1 {
+    margin-bottom: 35px;
+    margin-top: -20px;
+}
+
+.About-container img {
+    width: 300px;
+    height: 300px;
+}
+
+.pra p {
+    color: black;
+    font-size: 20px;
+    overflow: hidden;
+    margin-top: -30px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Blog */
+.blog h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+
+.blog-contanier {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+
+}
+
+.blog-contanier img {
+    width: 350px;
+    height: 300px;
+    padding: 10px;
+    margin-top: 50px;
+    border-radius: 20px;
+
+}
+
+.blog-contanier h3 {
+    text-align: center;
+    margin-bottom: -50px;
+    margin-top: 10px;
+}
+
+.blog-contanier p {
+    color: black;
+    margin-bottom: -40px;
+    margin-top: 5px;
+    font-size: 20px;
+    font-style: italic;
+
+}
+/* equipe */
+
+.Equipe h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+
+.equipe-contanier {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+
+}
+
+.equipe-contanier img {
+    width: 350px;
+    height: 300px;
+    padding: 10px;
+    margin-top: 50px;
+    border-radius: 20px;
+    
+
+}
+
+.equipe-contanier h3 {
+    text-align: center;
+    margin-bottom: -50px;
+    margin-top: 10px;
+}
+
+.equipe-contanier p {
+    color: black;
+    margin-bottom: -40px;
+    margin-top: 5px;
+    font-size: 20px;
+    font-style: italic;
+
+}
+
+/* contact */
+.contact {
+    background-color: rgb(24, 116, 108);
+    width: 100%;
+    height: 350px;
+    margin: 30px;
+
+}
+
+.contact-contenaier h1 {
+    color: white;
+    padding-top: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    display: flex;
+    width: 300px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 450px;
+}
+
+button {
+    display: flex;
+    width: 300px;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 450px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+
+/* footer */
+footer {
+     background-color:rgb(6, 6, 6); 
+      padding: 10px; 
+      margin-top: 30px;
+      height: 200px;
+}
+
+footer p {
+    font-weight: bold;
+    font-size: 20px;
+    
+}
+footer span{
+    color: red;
+}

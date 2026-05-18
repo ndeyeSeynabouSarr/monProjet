@@ -1,0 +1,49 @@
+/* styl generale de la page*/
+body
+{
+font-family: 'Times New Roman', Times, serif;
+background-color:#f4f6f9 ;
+text-align: center;
+}
+/* titre principal*/
+h1
+{
+    color: black;
+    margin-bottom: 20px;
+}
+/* tableau*/
+table
+{
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    background-color: white;
+}
+/* en tete du tableau*/
+thead
+{
+    background-color: #349834;
+    color: #fff;
+}
+/* les celulle*/
+th, td
+{
+    border: 1px solid #111;
+    padding: 12px;
+}
+/* effet au cursor*/
+tr:hover
+{
+    background-color:darkgrey;
+    font-weight: 700;
+}
+/* pausse*/
+td[colspan]{
+    background-color:rgb(243, 209, 209) ;
+    font-weight: bold;
+}
+/*hoveur pausse*/
+td[colspan]:hover{
+    background-color:greenyellow ;
+    font-weight: bold;
+}
